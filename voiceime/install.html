@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安装 声入</title>
+<style>
+  :root{ --bg:#EEF2FB; --card:#ffffff; --label:#111318; --label2:#5F6673; --accent:#2F6BFF; --sep:#E1E6F0; }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; min-height:100vh; background:var(--bg); color:var(--label);
+    font-family:-apple-system,"SF Pro Text",system-ui,"PingFang SC",sans-serif;
+    -webkit-font-smoothing:antialiased;
+    display:flex; align-items:center; justify-content:center; padding:28px;
+  }
+  .card{
+    width:100%; max-width:420px; background:var(--card); border-radius:22px;
+    padding:30px 24px 26px; text-align:center; border:1px solid var(--sep);
+    box-shadow:0 20px 50px -24px rgba(20,40,90,.25);
+  }
+  .icon{
+    width:82px; height:82px; border-radius:19px; margin:0 auto 16px;
+    background:linear-gradient(145deg,#5C8CFF,#1E40D6);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .icon svg{ width:42px; height:42px; }
+  h1{ font-size:22px; margin:0 0 4px; }
+  .sub{ color:var(--label2); font-size:13px; margin-bottom:6px; }
+  .ver{ color:var(--label2); font-size:14px; margin-bottom:22px; }
+  a.btn{
+    display:block; background:var(--accent); color:#fff; text-decoration:none;
+    border-radius:14px; padding:15px 0; font-size:17px; font-weight:600;
+  }
+  .tips{ text-align:left; color:var(--label2); font-size:13px; line-height:1.75;
+         margin-top:22px; border-top:1px solid var(--sep); padding-top:16px; }
+  .tips b{ color:var(--label); }
+  .alt{ display:block; margin-top:14px; color:var(--label2); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="icon">
+    <svg viewBox="0 0 24 24" fill="#fff"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+  </div>
+  <h1>声入</h1>
+  <div class="sub">拼音打字 + 语音输入的 iOS 输入法</div>
+  <div class="ver">当前版本 <b>0.1+12</b></div>
+  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https://aimoment29.github.io/apps-dist/voiceime/manifest.plist">安装</a>
+  <div class="tips">
+    1. 必须在 <b>Safari</b> 打开本页（微信里点「···」→ 在浏览器打开）<br>
+    2. 点「安装」→ 回桌面等待装完<br>
+    3. 打不开时：设置 → 通用 → <b>VPN与设备管理</b> → 信任证书；
+       或 隐私与安全性 → <b>开发者模式</b> → 开启<br>
+    4. 「Unable to Verify」→ 关 VPN 或换蜂窝网络再点图标<br>
+    5. 装好后：设置 → 通用 → 键盘 → 键盘 → <b>添加新键盘 → 声入</b>，再点「声入」打开<b>允许完全访问</b><br>
+    6. 先打开一次「声入」App，它会自动准备拼音词库
+  </div>
+  <a class="alt" href="../index.html">更多 App ›</a>
+</div>
+</body>
+</html>
