@@ -1,0 +1,7 @@
+{
+  "version": "0.1",
+  "build": 34,
+  "notes": "1. 本机离线识别只保留 X-ASR（中英混说、自带标点），旧模型自动清理\n2. 新增热词与替换规则（X-ASR、Apple 识别都支持），热词表在线自动更新\n3. 新增「句末自动补句号」开关\n4. 新增 App 自动检查更新\n5. 修复：最后一个字识别不出、实时文字带下划线、删除弹窗位置不对",
+  "date": "2026-12-02 16:49",
+  "manifest": "https://aimoment29.github.io/apps-dist/voiceime/manifest.plist"
+}

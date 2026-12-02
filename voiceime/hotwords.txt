@@ -1,0 +1,63 @@
+# 声入 热词表
+# version: 1
+# 在线地址：https://aimoment29.github.io/apps-dist/voiceime/hotwords.txt （App 每次打开都检查，版本更新才换）
+# 发布：改这个文件（VoiceIME/Hotwords/default-hotwords.txt），跑 tool/publish_hotwords.sh，版本号自动 +1
+#
+# 写法：
+#   一行一个热词：识别时读音接近就优先认成它（本机 X-ASR 和 Apple 识别都有效）
+#   行尾可写「 :分数」单独加分，默认 1.5，别超过 3（太高会把别的话也拉成热词；只对 X-ASR 有效）
+#   「原文 => 改成」是替换规则：识别完把原文换掉，所有识别引擎都有效；英文不分大小写，只换整词
+#   # 开头是注释
+
+# AI 产品
+Claude
+Anthropic
+ChatGPT
+GPT
+OpenAI
+Gemini
+DeepSeek
+Kimi
+豆包
+通义千问
+千问
+文心一言
+智谱
+Copilot
+Cursor
+Grok
+Llama
+Midjourney
+Perplexity
+
+# 开发
+GitHub
+Xcode
+Swift
+SwiftUI
+Python
+JavaScript
+TypeScript
+API
+MCP
+Docker
+
+# 苹果
+iPhone
+iPad
+MacBook
+macOS
+iOS
+App Store
+TestFlight
+
+# 替换规则
+chat G P T => ChatGPT
+Chat GPT => ChatGPT
+G P T => GPT
+deep seek => DeepSeek
+Git Hub => GitHub
+X code => Xcode
+open AI => OpenAI
+Mac Book => MacBook
+通一千问 => 通义千问
