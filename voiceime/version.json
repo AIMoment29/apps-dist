@@ -1,7 +1,7 @@
 {
   "version": "0.1",
-  "build": 38,
-  "notes": "1. 数字写成阿拉伯数字（一百二十三 → 123、百分之五十 → 50%），「三个」「星期三」这类不改；默认开\n2. 句末自动补句号改为默认开\n3. 修复：点「更新」没反应",
-  "date": "2026-12-02 17:17",
+  "build": 40,
+  "notes": "1. 去掉「点击说话」上的绿点",
+  "date": "2026-12-02 18:36",
   "manifest": "https://aimoment29.github.io/apps-dist/voiceime/manifest.plist"
 }
