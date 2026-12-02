@@ -1,5 +1,5 @@
 # 声入 热词表
-# version: 1
+# version: 2
 # 在线地址：https://aimoment29.github.io/apps-dist/voiceime/hotwords.txt （App 每次打开都检查，版本更新才换）
 # 发布：改这个文件（VoiceIME/Hotwords/default-hotwords.txt），跑 tool/publish_hotwords.sh，版本号自动 +1
 #
