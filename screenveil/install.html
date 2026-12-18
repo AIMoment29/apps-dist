@@ -29,15 +29,15 @@ article{padding:21px 0;justify-content:space-between;min-height:108px}
 article+article{border-top:1px solid #e8edf6;padding-bottom:0}
 h3{font-size:17px}
 article p,section>p,li,footer{font-size:14px}
-article a,article small{display:block;text-align:center;white-space:nowrap;color:white;background:#315fe3;padding:10px 17px;border-radius:30px;font-size:14px;font-weight:600}
+article a{display:block;text-align:center;white-space:nowrap;color:white;background:#315fe3;padding:10px 17px;border-radius:30px;font-size:14px;font-weight:600}
 article a:hover{background:#214ecb;text-decoration:none}
-article small{color:#526788;background:#edf2fa}
+
 .guide{margin:18px 0 24px}
 ol{padding-left:20px;margin:14px 0}
 li{padding:3px 0 3px 5px}
 li::marker{color:#2857c8;font-weight:bold}
 footer{flex-wrap:wrap}
-@media(max-width:720px){main{padding:20px 16px 32px}.grid{grid-template-columns:1fr;gap:14px}header{gap:15px;padding:28px 2px}img{width:72px;height:72px}h1{font-size:26px}h1 small{font-size:15px}header p{font-size:14px}section{padding:20px}article{min-height:0;padding:16px 0;gap:8px}article a,article small{padding:10px 14px}.guide{margin-top:14px}}
+@media(max-width:720px){main{padding:20px 16px 32px}.grid{grid-template-columns:1fr;gap:14px}header{gap:15px;padding:28px 2px}img{width:72px;height:72px}h1{font-size:26px}h1 small{font-size:15px}header p{font-size:14px}section{padding:20px}article{min-height:0;padding:16px 0;gap:8px}article a{padding:10px 14px}.guide{margin-top:14px}}
 </style>
 </head>
 <body><main>
@@ -47,13 +47,14 @@ footer{flex-wrap:wrap}
 <div class="grid">
 <section><h2><span>01</span>手机控制端</h2>
 <article><div><h3>Android 手机</h3><p>Android 8 及以上</p></div><a aria-label="下载 Android 手机控制端 APK" href="https://github.com/AIMoment29/apps-dist/releases/download/screenveil-v0.8/ScreenVeil-Phone.apk">下载 APK ↓</a></article>
-<article><div><h3>iPhone</h3><p>iOS 17 及以上 · TestFlight</p></div><small>暂未开放</small></article>
+<article><div><h3>iPhone</h3><p>iOS 17 及以上 · 仅限受邀</p></div><a href="https://apps.apple.com/cn/app/testflight/id899247664" aria-label="在 App Store 获取 TestFlight">获取 TestFlight</a></article>
 </section>
 <section><h2><span>02</span>电视与电脑被控端</h2>
 <article><div><h3>Android TV</h3><p>Android 8 及以上</p></div><a aria-label="下载 Android TV 被控端 APK" href="https://github.com/AIMoment29/apps-dist/releases/download/screenveil-v0.8/ScreenVeil-TV.apk">下载 APK ↓</a></article>
 <article><div><h3>Windows</h3><p>x64 · 未签名</p></div><a aria-label="下载 Windows 被控端 EXE" href="https://github.com/AIMoment29/apps-dist/releases/download/screenveil-v0.8/ScreenVeil.exe">下载 EXE ↓</a></article>
 </section></div>
 <section class="guide"><h2>第一次连接</h2>
+<p style="margin-top:12px">iPhone 用户先安装 TestFlight，再打开收到的「幕控」测试邀请。当前没有公开邀请链接。</p>
 <ol>
 <li>把手机和被控设备接到同一可信局域网。在电视上允许悬浮窗，或在电脑上运行 ScreenVeil.exe。</li>
 <li>先在被控端修改默认配对码。手机打开幕控，选择设备，输入新的 8 位配对码。</li>
