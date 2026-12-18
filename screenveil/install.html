@@ -33,6 +33,14 @@ article a{display:block;text-align:center;white-space:nowrap;color:white;backgro
 article a:hover{background:#214ecb;text-decoration:none}
 
 .guide{margin:18px 0 24px}
+.permissions{margin-top:18px}
+.permissions .grid{margin-top:14px;gap:12px}
+.permissions .grid>div{background:#f4f8ff;border-radius:16px;padding:16px}
+.permissions p,details{font-size:14px;margin-top:6px}
+.permissions strong{color:#172e50}
+details{border-top:1px solid #e8edf6;padding-top:14px;margin-top:16px}
+summary{cursor:pointer;color:#2857c8;font-weight:600}
+details p{margin-top:8px}
 ol{padding-left:20px;margin:14px 0}
 li{padding:3px 0 3px 5px}
 li::marker{color:#2857c8;font-weight:bold}
@@ -53,13 +61,33 @@ footer{flex-wrap:wrap}
 <article><div><h3>Android TV</h3><p>Android 8 及以上</p></div><a aria-label="下载 Android TV 被控端 APK" href="https://github.com/AIMoment29/apps-dist/releases/download/screenveil-v0.8/ScreenVeil-TV.apk">下载 APK ↓</a></article>
 <article><div><h3>Windows</h3><p>x64 · 未签名</p></div><a aria-label="下载 Windows 被控端 EXE" href="https://github.com/AIMoment29/apps-dist/releases/download/screenveil-v0.8/ScreenVeil.exe">下载 EXE ↓</a></article>
 </section></div>
+<section class="permissions">
+<h2>各端权限与设置</h2>
+<p>选一部手机和一台电视或电脑，按对应说明设置即可。</p>
+<div class="grid">
+<div><h3>Android 手机</h3>
+<p><strong>允许联网。</strong>幕控通过局域网查找和控制设备。通常无需手动授权，若系统询问，请允许使用 Wi-Fi 或访问局域网。</p>
+<p>手机端无需悬浮窗或无障碍权限。</p></div>
+<div><h3>iPhone</h3>
+<p><strong>允许「本地网络」。</strong>先安装 TestFlight，打开收到的「幕控」测试邀请完成安装。首次查找设备时点「允许」。</p>
+<p>若曾拒绝，在<a href="https://support.apple.com/zh-cn/102229">「设置」→「隐私与安全性」→「本地网络」</a>中打开「幕控」。</p></div>
+<div><h3>Android TV</h3>
+<p><strong>允许悬浮窗。</strong>打开「幕控电视端」，点「允许在其他应用上层显示」，授权后返回，确认显示「准备就绪」。不支持悬浮窗的电视无法接收控制。</p>
+<p>若切换应用或重启后经常离线，可在电视设置中允许幕控后台运行和自启动。同步静音会调整媒体音量，无需麦克风权限。</p></div>
+<div><h3>Windows</h3>
+<p><strong>允许专用网络通信。</strong>运行 ScreenVeil.exe，若防火墙弹出提示，仅允许受信任的专用网络。最小化后可继续接收。</p>
+<p>可勾选「登录后自动启动」。如需调低外接显示器背光，请在显示器菜单中开启 DDC/CI。仅显示黑色画面无需此设置。</p></div>
+</div></section>
 <section class="guide"><h2>第一次连接</h2>
-<p style="margin-top:12px">iPhone 用户先安装 TestFlight，再打开收到的「幕控」测试邀请。当前没有公开邀请链接。</p>
 <ol>
-<li>把手机和被控设备接到同一可信局域网。在电视上允许悬浮窗，或在电脑上运行 ScreenVeil.exe。</li>
+<li>把手机和被控设备接入同一可信局域网，确保两者在同一 IPv4 子网。电视或电脑也可以用网线连接路由器。</li>
 <li>先在被控端修改默认配对码。手机打开幕控，选择设备，输入新的 8 位配对码。</li>
 <li>点「立即黑屏」可同步静音。点「恢复画面」，或在被控端轻触屏幕、单击鼠标或按键即可恢复。</li>
 </ol>
-<p>幕控不会锁屏或主动让设备待机。支持调光的屏幕会尝试降低背光并在恢复时调回原值。仅在自己有权管理的设备上使用。</p></section>
+<p>幕控不会锁屏或主动让设备待机。支持调光的屏幕会尝试降低背光并在恢复时调回原值。仅在自己有权管理的设备上使用。</p>
+<details><summary>找不到设备或连接不上？</summary>
+<p>先确认电视端显示「准备就绪」或电脑端仍在运行。访客 Wi-Fi 或路由器的客户端隔离可能阻止设备互访。若只是列表里找不到设备，点手机端「手动连接」，输入被控端的局域网 IPv4 地址。</p>
+<p>Windows 防火墙如有自定义规则，请检查专用网络是否允许来自本地子网的 TCP 48731（控制）、UDP 48731（发现）和系统 mDNS（自动发现）。无需关闭防火墙或向公网开放端口。</p>
+</details></section>
 <footer><a href="https://github.com/AIMoment29/apps-dist/releases/tag/screenveil-v0.8">0.8 版本说明 ↗</a><a href="https://github.com/AIMoment29/apps-dist/releases/download/screenveil-v0.8/SHA256SUMS.txt">SHA-256 校验值 ↓</a></footer>
 </main></body></html>
