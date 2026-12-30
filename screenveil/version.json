@@ -3,7 +3,7 @@
   "iosBuild": 19,
   "androidPhoneVersion": "0.9.5",
   "androidPhoneCode": 15,
-  "tvVersion": "0.8.10",
-  "tvCode": 19,
-  "windowsVersion": "0.8.12"
+  "tvVersion": "0.8.11",
+  "tvCode": 20,
+  "windowsVersion": "0.8.13"
 }
