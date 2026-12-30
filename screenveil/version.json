@@ -1,8 +1,8 @@
 {
-  "iosVersion": "0.9.8",
-  "iosBuild": 19,
-  "androidPhoneVersion": "0.9.5",
-  "androidPhoneCode": 15,
+  "iosVersion": "0.9.9",
+  "iosBuild": 21,
+  "androidPhoneVersion": "0.9.6",
+  "androidPhoneCode": 16,
   "tvVersion": "0.8.11",
   "tvCode": 20,
   "windowsVersion": "0.8.15"
